@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  openclaw:
+    image: ghcr.io/openclaw/openclaw:latest
+    container_name: openclaw
+    restart: always
+    ports:
+      - "18789:18789"
+    volumes:
+      - /home/ubuntu/openclaw_data:/home/openclaw/.openclaw
